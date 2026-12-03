@@ -1,10 +1,35 @@
 {
   "provider": "Codex",
-  "snapshotAt": "2026-11-10T05:18:31.000Z",
+  "snapshotAt": "2026-12-03T08:12:11.000Z",
   "coverageStartsAt": "2025-09-17T04:02:52.000Z",
   "sourceName": "Codex Resets",
   "sourceUrl": "https://codex-resets.com/",
   "events": [
+    {
+      "announcedAt": "2026-12-03T07:47:17.000Z",
+      "sourceUrl": "https://x.com/thsottiaux/status/2128395632465576043",
+      "kind": "usage"
+    },
+    {
+      "announcedAt": "2026-12-02T04:44:12.000Z",
+      "sourceUrl": "https://x.com/thsottiaux/status/2127987172976529572",
+      "kind": "usage"
+    },
+    {
+      "announcedAt": "2026-11-26T07:26:16.000Z",
+      "sourceUrl": "https://x.com/thsottiaux/status/2125853628250599730",
+      "kind": "banked"
+    },
+    {
+      "announcedAt": "2026-11-24T18:43:21.000Z",
+      "sourceUrl": "https://x.com/thsottiaux/status/2125299248782778588",
+      "kind": "banked"
+    },
+    {
+      "announcedAt": "2026-11-12T21:59:39.000Z",
+      "sourceUrl": "https://x.com/thsottiaux/status/2120999993079451919",
+      "kind": "banked"
+    },
     {
       "announcedAt": "2026-11-01T23:27:20.000Z",
       "sourceUrl": "https://x.com/thsottiaux/status/2117035794678546764",

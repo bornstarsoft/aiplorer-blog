@@ -4,19 +4,16 @@
 
 ACTIVE_WRITER = NONE
 
-- Last AI / WORK-ID: CODEX / AIP-RESET-NOV10; DONE (release preparation).
-- HEAD / WIP: based on main at 29ec3e3; two banked announcements, updated
-  tracker notice and this document only. Other 28 owner WIP files excluded.
-- QA: PASS 156 Node tests, reset validator/self-test, isolated minified Hugo
-  build, 68 rendered record fingerprints, 12 credit rows including combined
-  events, and unchanged latest usage timestamp and previous 66 events.
-  Eight draft exclusions, 291 legacy post URLs and sitemap XML also passed.
-  Existing legacy-post raw-HTML warning remains unchanged. Browser NOT_RUN;
-  no template or script changes. Live verification is pending at commit.
-- NEXT_SINGLE_TASK: deploy the exact three-file release and verify the banked
-  label on production home and both new credit entries on the tracker.
-- BLOCKER / Owner approval: none. Owner authorized verification and production
-  deployment on November 10. Web GitHub exception applies.
+- Last AI / WORK-ID: CODEX / AIP-RESET-AND-LOOM; DONE (release preparation).
+- HEAD / WIP: based on main at aa3336f; two usage resets, three reset credit
+  announcements, and the reviewed Loom AI entry. Other 28 owner WIP files excluded.
+- QA: PASS 257 Node tests, repository validators, isolated draft and minified
+  production Hugo builds, 73 record fingerprints, eight draft exclusions,
+  291 unchanged legacy post URLs, and Playwright checks for the reset return
+  badge, filters, and Loom discovery and save flows. Live verification is pending at commit.
+- NEXT_SINGLE_TASK: verify the deployed home, reset tracker, and Loom page.
+- BLOCKER / Owner approval: none. Owner authorized production deployment on
+  December 3. Web GitHub exception applies.
 
 
 ## Purpose
@@ -56,9 +53,9 @@ served a different task and reduced the visibility of the historical data.
 
 ## Public Codex History
 
-`data/codex_reset_history.json` contains a manually checked snapshot of 68
+`data/codex_reset_history.json` contains a manually checked snapshot of 73
 public Codex reset/credit announcements observed between September 17, 2025 and
-November 1, 2026 UTC, rechecked on November 10, 2026 KST. Each row stores the UTC announcement
+December 3, 2026 UTC, rechecked on December 3, 2026 KST. Each row stores the UTC announcement
 timestamp, source X post URL, and an explicit `kind`. The seed was checked
 against `https://codex-resets.com/`, which states
 that it collects posts from `@thsottiaux` and is not affiliated with OpenAI.
@@ -83,6 +80,35 @@ present the event count as a count of identical account resets.
 The source can also show a separate reset-watch signal for a possible future
 event. Aiplorer excludes those signals until they appear in the confirmed reset
 announcement log; they are not added as forecasts or event records.
+
+### December 3 Check: Two Usage Completions and Three Banked Records
+
+- Checked at 2026-12-03T08:12:11Z (17:12:11 KST). The
+  [Codex Resets API](https://codex-resets.com/api/v1/resets?limit=100)
+  returned 76 rows at 08:06:54.700 UTC with no further page. All 68 prior
+  Aiplorer source URLs and timestamps match. Three previously excluded
+  October `observed` rows still have pre-completion source links.
+- Direct X page metadata matched the archive's time and wording for
+  all five additions. The timestamps below are public post times, not
+  individual account delivery times.
+  - December 3, 07:47:17 UTC (16:47:17 KST): [usage reset completion](https://x.com/thsottiaux/status/2128395632465576043).
+  - December 2, 04:44:12 UTC (13:44:12 KST): [previous usage reset completion](https://x.com/thsottiaux/status/2127987172976529572).
+    Its forward-looking notice is not a separate event.
+  - November 26, 07:26:16 UTC (16:26:16 KST): [banked reset activation](https://x.com/thsottiaux/status/2125853628250599730).
+  - November 24, 18:43:21 UTC (November 25, 03:43:21 KST): [ChatGPT Business banked reset announcement](https://x.com/thsottiaux/status/2125299248782778588).
+  - November 12, 21:59:39 UTC (November 13, 06:59:39 KST): [banked reset activation announcement](https://x.com/thsottiaux/status/2120999993079451919).
+- Total: 73 records (56 usage, 13 banked, 2 both, 2 unclassified).
+  Only the two completion announcements affect the usage timeline.
+  [OpenAI's reset guide](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+  distinguishes automatic resets, banked resets, and scheduled refreshes.
+  No account eligibility, expiry, personal usage, or prediction is inferred.
+- This release also adds a reviewed Loom AI profile to Productivity Tools.
+  [Atlassian's chapter and summary guide](https://support.atlassian.com/loom/docs/how-auto-titles-summaries-and-chapters-work/),
+  [sharing settings](https://support.atlassian.com/loom/docs/use-looms-privacy-settings/),
+  [pricing](https://www.loom.com/pricing), and
+  [privacy](https://www.atlassian.com/legal/privacy-policy) were checked.
+  The editorial example checks the spoken difference between a tentative
+  proposal and an approved decision. No vendor session was run.
 
 ### November 10 Check: Two Banked Announcements Added
 
