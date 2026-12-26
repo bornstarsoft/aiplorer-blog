@@ -4,16 +4,19 @@
 
 ACTIVE_WRITER = NONE
 
-- Last AI / WORK-ID: CODEX / AIP-RESET-AND-LOOM; DONE (release preparation).
-- HEAD / WIP: based on main at aa3336f; two usage resets, three reset credit
-  announcements, and the reviewed Loom AI entry. Other 28 owner WIP files excluded.
+- Last AI / WORK-ID: CODEX / AIP-DEC-RESET-DEPLOY; DONE (release preparation).
+- HEAD / WIP: based on main at 3871e41; three Codex usage announcements
+  and separate Claude, Gemini, and GitHub Copilot usage notes. Other 28 owner
+  WIP files excluded from validation.
 - QA: PASS 257 Node tests, repository validators, isolated draft and minified
-  production Hugo builds, 73 record fingerprints, eight draft exclusions,
-  291 unchanged legacy post URLs, and Playwright checks for the reset return
-  badge, filters, and Loom discovery and save flows. Live verification is pending at commit.
-- NEXT_SINGLE_TASK: verify the deployed home, reset tracker, and Loom page.
-- BLOCKER / Owner approval: none. Owner authorized production deployment on
-  December 3. Web GitHub exception applies.
+  production Hugo builds, 76 Codex records, eight draft exclusions, 291 legacy
+  post URLs, and Playwright checks for the home clock, return badge, banked
+  filter, provider jump link, and layout at three widths. The production build
+  and validators were rerun for the four-file release. Live QA pending at commit.
+- NEXT_SINGLE_TASK: verify the production home clock and tracker provider notes
+  after the Git-triggered Cloudflare Pages deployment.
+- BLOCKER / Owner approval: Owner authorized committing and deploying only the
+  four reset-tracker files. Web GitHub exception applies.
 
 
 ## Purpose
@@ -53,9 +56,9 @@ served a different task and reduced the visibility of the historical data.
 
 ## Public Codex History
 
-`data/codex_reset_history.json` contains a manually checked snapshot of 73
+`data/codex_reset_history.json` contains a manually checked snapshot of 76
 public Codex reset/credit announcements observed between September 17, 2025 and
-December 3, 2026 UTC, rechecked on December 3, 2026 KST. Each row stores the UTC announcement
+December 25, 2026 UTC (December 26 KST), rechecked on December 26, 2026 KST. Each row stores the UTC announcement
 timestamp, source X post URL, and an explicit `kind`. The seed was checked
 against `https://codex-resets.com/`, which states
 that it collects posts from `@thsottiaux` and is not affiliated with OpenAI.
@@ -80,6 +83,35 @@ present the event count as a count of identical account resets.
 The source can also show a separate reset-watch signal for a possible future
 event. Aiplorer excludes those signals until they appear in the confirmed reset
 announcement log; they are not added as forecasts or event records.
+
+### December 26 Check: Three Codex Usage Records and Claude Holiday Terms
+
+- Checked at 2026-12-26T12:18:58Z (21:18:58 KST). The
+  [Codex Resets API](https://codex-resets.com/api/v1/resets?limit=100)
+  returned 79 records at 12:15:09.180 UTC, with no further page. All 73
+  previously tracked URLs and timestamps match. Three older pre-completion
+  October observations remain excluded.
+- Three rollout reports match the UTC publication times and source URLs in the
+  [December cross-check](https://retroaitracker.com/codex/resets/2026-12).
+  Direct X retrieval did not expose the posts; the linked post IDs independently
+  match the archive timestamps to the second.
+  - [December 25, 22:49:48 UTC](https://x.com/thsottiaux/status/2136595292728484104)
+    (December 26, 07:49:48 KST): first holiday rollout reported as largely
+    complete. The same post's second-reset announcement is not a second event.
+  - [December 19, 22:21:11 UTC](https://x.com/thsottiaux/status/2134413765903069224)
+    (December 20, 07:21:11 KST): usage reset reported.
+  - [December 12, 04:09:55 UTC](https://x.com/thsottiaux/status/2131602423676641488)
+    (December 12, 13:09:55 KST): usage reset reported.
+- Total: 76 records (59 usage, 13 banked, 2 both, 2 unclassified). No additional
+  Codex banked announcement or second holiday rollout completion was verified.
+- [Anthropic's official holiday terms](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)
+  distinguish the manual reset, which expired December 25 at 07:59 UTC,
+  from the reduced usage counting for eligible plans through January 4, 2027
+  at 00:00 UTC. The latter is not a reset and does not apply to API usage or
+  usage credits. Neither goes into Codex history or its return-visit counts.
+- [Gemini's limits](https://support.google.com/gemini/answer/16275805?hl=en)
+  and [GitHub Copilot's monthly credits](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing)
+  are documented as normal refresh rules only, not as special reset events.
 
 ### December 3 Check: Two Usage Completions and Three Banked Records
 

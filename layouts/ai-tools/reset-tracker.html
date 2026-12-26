@@ -13,8 +13,11 @@
           <h1>{{ .Title }}</h1>
           <p class="aiplorer-reset-tracker__lead">{{ .Params.description }}</p>
           <div class="aiplorer-actions">
-            <a class="aiplorer-button aiplorer-button--primary" href="#public-history">View reset pulse</a>
-            <a class="aiplorer-button aiplorer-button--light" href="#provider-status">Check service status</a>
+            <a class="aiplorer-button aiplorer-button--primary" href="#public-history">Codex reset history</a>
+            {{ with .Params.providerUsageNotes }}
+              <a class="aiplorer-button aiplorer-button--light" href="#provider-usage">Claude &amp; other limits</a>
+            {{ end }}
+            <a class="aiplorer-button aiplorer-button--light" href="#provider-status">Service status</a>
           </div>
         </div>
         <dl class="aiplorer-reset-tracker__facts" aria-label="AI Reset Tracker summary">
@@ -134,8 +137,7 @@
           </div>
           <p class="aiplorer-reset-distinction__source">
             Account eligibility and timing vary. Review your Usage page and
-            <a href="https://help.openai.com/en/articles/20001498-how-banked-codex-resets-work" target="_blank" rel="noopener nofollow">OpenAI's banked reset guide {{ partial "aiplorer-icon.html" "external-link" }}</a>.
-            OpenAI identifies Sep 3 and Sep 4, 2026 as banked-reset offer days and Sep 7 as an automatic global reset, not another saved reset.
+            <a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex" target="_blank" rel="noopener nofollow">OpenAI's guide to Codex resets {{ partial "aiplorer-icon.html" "external-link" }}</a>.
           </p>
         </section>
 
@@ -377,6 +379,39 @@
         <script type="application/json" data-reset-history-data>{{ $history | jsonify | safeJS }}</script>
       </div>
     </section>
+
+    {{ with .Params.providerUsageNotes }}
+      <section class="aiplorer-reset-status" id="provider-usage" aria-labelledby="provider-usage-heading">
+        <div class="aiplorer-shell">
+          <div class="aiplorer-reset-status__heading">
+            <div>
+              <h2 id="provider-usage-heading">Claude &amp; other usage limits</h2>
+              <p>Official terms reviewed <time datetime="{{ .checkedOn }}">{{ time.Format "Jan 2, 2006" .checkedOn }}</time>. These are separate from the Codex timeline above.</p>
+            </div>
+          </div>
+          <div class="aiplorer-reset-status__grid">
+            {{ range .groups }}
+              <article class="aiplorer-reset-status-card">
+                <div class="aiplorer-reset-status-card__heading">
+                  <div>
+                    <h3>{{ .title }}</h3>
+                    <p>{{ .subtitle }}</p>
+                  </div>
+                </div>
+                {{ range .notes }}
+                  <p class="aiplorer-reset-status-card__description">{{ . }}</p>
+                {{ end }}
+                <div class="aiplorer-reset-status-card__footer">
+                  {{ range .links }}
+                    <a href="{{ .url }}" target="_blank" rel="noopener nofollow">{{ .label }} {{ partial "aiplorer-icon.html" "external-link" }}</a>
+                  {{ end }}
+                </div>
+              </article>
+            {{ end }}
+          </div>
+        </div>
+      </section>
+    {{ end }}
 
     <section class="aiplorer-reset-status" id="provider-status" aria-labelledby="provider-status-heading">
       <div class="aiplorer-shell">
